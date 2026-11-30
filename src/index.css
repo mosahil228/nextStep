@@ -268,8 +268,8 @@ h4 { font-size: 14px; margin: 20px 0 8px; display: flex; align-items: center; ga
 .save-btn.saved { color: var(--accent); }
 .job-badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .job-meta { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; color: var(--text-2); }
-.job-meta li { display: inline-flex; align-items: center; gap: 8px; }
-.job-meta svg { color: var(--muted); flex: none; }
+.job-meta li { display: inline-flex; align-items: flex-start; gap: 8px; min-width: 0; max-width: 100%; line-height: 1.45; overflow-wrap: anywhere; }
+.job-meta svg { color: var(--muted); flex: none; margin-top: 2px; }
 .job-skills { display: flex; flex-wrap: wrap; gap: 6px; }
 .job-skills span { min-height: 24px; max-width: 100%; padding: 3px 8px; line-height: 1.4; overflow-wrap: anywhere; display: inline-flex; align-items: center; border-radius: 6px; font-family: var(--mono); font-size: 12px; color: var(--text-2); background: var(--raised); }
 .job-skills.lg span { min-height: 28px; padding: 4px 10px; font-size: 13px; }
@@ -416,10 +416,10 @@ h4 { font-size: 14px; margin: 20px 0 8px; display: flex; align-items: center; ga
 .jd li { position: relative; padding-left: 20px; color: var(--text-2); line-height: 1.6; }
 .jd li::before { content: ''; position: absolute; left: 4px; top: 0.72em; width: 6px; height: 1px; background: var(--muted); }
 .facts { list-style: none; display: flex; flex-direction: column; margin-bottom: 20px; }
-.facts li { display: grid; grid-template-columns: 20px 1fr auto; gap: 8px; align-items: center; height: 40px; font-size: 14px; border-bottom: 1px solid var(--line); }
-.facts svg { color: var(--muted); }
-.facts span { color: var(--text-2); }
-.facts b { font-weight: 500; }
+.facts li { display: grid; grid-template-columns: 20px auto minmax(0, 1fr); gap: 8px 12px; align-items: start; min-height: 40px; padding: 10px 0; box-sizing: border-box; font-size: 14px; line-height: 1.45; border-bottom: 1px solid var(--line); }
+.facts svg { color: var(--muted); margin-top: 2px; }
+.facts span { color: var(--text-2); white-space: nowrap; }
+.facts b { font-weight: 500; text-align: right; overflow-wrap: anywhere; }
 .panel.warn { display: flex; gap: 12px; color: var(--text-2); }
 .panel.warn svg { flex: none; color: var(--muted); margin-top: 2px; }
 .tg-side { display: flex; align-items: center; gap: 12px; color: var(--text-2); transition: background-color var(--fast) var(--ease); }
